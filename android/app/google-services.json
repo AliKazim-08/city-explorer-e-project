@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "159892481030",
+    "project_id": "e-project-city-explorer",
+    "storage_bucket": "e-project-city-explorer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159892481030:android:c1f7e5cc17c01b8ad38f87",
+        "android_client_info": {
+          "package_name": "com.example.e_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3-pIH1OtabNMWbbXW28F_QGHBJZrd1tA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
